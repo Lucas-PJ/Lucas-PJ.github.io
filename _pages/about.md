@@ -67,6 +67,7 @@ In Proceedings of the 13th International Conference on Learning Representations.
 - *2021* National Scholarship for Undergraduate Students
 - *2020* National Scholarship for Undergraduate Students
 
-# 💻 Internships
-- *2025.03 - Present*, Alimama, Beijing, China. Primarily engaged in research on Temporal Cascade Prediction and sales forecasting for private-domain e-commerce traffic scenarios.
+# 💻 Internships & Visits
+- *2025.03 - 2026.08*, Alimama, Beijing, China. Primarily engaged in research on Temporal Cascade Prediction and sales forecasting for private-domain e-commerce traffic scenarios.
 - *2026.08 - Present*, Huawei, Beijing, China. Focused on research into Generative Recommendation for Huawei Terminal Advertising.
+- *2026.10 - Present*, The University of Queensland (UQ), Brisbane, Australia. Focused on research into Generative Recommendation, particularly cold-start modeling and post-training optimization.
